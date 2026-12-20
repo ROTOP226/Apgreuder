@@ -2,7 +2,7 @@ name: Build addon
 
 on:
   push:
-    branches: [main]
+    branches: [main, master]
   workflow_dispatch:
 
 permissions:
@@ -14,10 +14,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Show files
+        run: find . -path ./.git -prune -o -type f -print
+
       - name: Pack
         run: |
-          (cd UpgraderBP && zip -r ../UpgraderBP.mcpack .)
-          (cd UpgraderRP && zip -r ../UpgraderRP.mcpack .)
+          BP=""
+          RP=""
+          for m in $(find . -name manifest.json -not -path "./.git/*"); do
+            d=$(dirname "$m")
+            if grep -q '"type": "data"' "$m"; then BP="$d"; fi
+            if grep -q '"type": "resources"' "$m"; then RP="$d"; fi
+          done
+          echo "BP=$BP RP=$RP"
+          test -n "$BP" || { echo "Не найден behavior pack"; exit 1; }
+          test -n "$RP" || { echo "Не найден resource pack"; exit 1; }
+          (cd "$BP" && zip -r "$GITHUB_WORKSPACE/UpgraderBP.mcpack" .)
+          (cd "$RP" && zip -r "$GITHUB_WORKSPACE/UpgraderRP.mcpack" .)
           zip Upgrader.mcaddon UpgraderBP.mcpack UpgraderRP.mcpack
 
       - name: Release
