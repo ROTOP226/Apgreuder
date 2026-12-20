@@ -5,14 +5,14 @@
     "name": "Upgrader RP",
     "description": "Текстуры и интерфейс апгрейдера",
     "uuid": "6934e382-85bb-4739-80bd-8e64a509e864",
-    "version": [1, 0, 4],
+    "version": [1, 0, 7],
     "min_engine_version": [1, 21, 60]
   },
   "modules": [
     {
       "type": "resources",
       "uuid": "2c1a7d55-9b0e-4f3a-8d64-5a7be1c93f20",
-      "version": [1, 0, 4]
+      "version": [1, 0, 7]
     }
   ]
 }
