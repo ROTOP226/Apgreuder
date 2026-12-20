@@ -20,10 +20,9 @@
     "bindings": [{ "binding_name": "#title_text" }],
     "controls": [
       {
-        "upgrader_test_image": {
-          "type": "image",
-          "texture": "textures/items/apple",
-          "size": [64, 64],
+        "upgrader_frame": {
+          "type": "panel",
+          "size": [250, 190],
           "$title_needs_to_contain": "upgrader_ui:",
           "bindings": [
             {
@@ -31,6 +30,119 @@
               "source_control_name": "upgrader_form_panel",
               "source_property_name": "(not ((#title_text - $title_needs_to_contain) = #title_text))",
               "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "bg": {
+                "type": "image",
+                "texture": "textures/ui/white_background",
+                "color": [0.07, 0.08, 0.11],
+                "layer": 1
+              }
+            },
+            {
+              "title": {
+                "type": "label",
+                "text": "ITEM UPGRADER",
+                "color": [1, 1, 1],
+                "anchor_from": "top_middle",
+                "anchor_to": "top_middle",
+                "offset": [0, 6],
+                "layer": 3
+              }
+            },
+            {
+              "left_slot": {
+                "type": "image",
+                "texture": "textures/ui/white_background",
+                "color": [0.14, 0.15, 0.19],
+                "size": [70, 80],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [8, 24],
+                "layer": 2
+              }
+            },
+            {
+              "left_text": {
+                "type": "label",
+                "text": "Value: 40",
+                "color": [0.8, 0.8, 0.8],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "offset": [20, 80],
+                "layer": 3
+              }
+            },
+            {
+              "right_slot": {
+                "type": "image",
+                "texture": "textures/ui/white_background",
+                "color": [0.14, 0.15, 0.19],
+                "size": [70, 80],
+                "anchor_from": "top_right",
+                "anchor_to": "top_right",
+                "offset": [-8, 24],
+                "layer": 2
+              }
+            },
+            {
+              "right_text": {
+                "type": "label",
+                "text": "Value: 400",
+                "color": [0.8, 0.8, 0.8],
+                "anchor_from": "top_right",
+                "anchor_to": "top_right",
+                "offset": [-14, 80],
+                "layer": 3
+              }
+            },
+            {
+              "chance_circle": {
+                "type": "image",
+                "texture": "textures/ui/white_background",
+                "color": [0.14, 0.15, 0.19],
+                "size": [80, 80],
+                "anchor_from": "top_middle",
+                "anchor_to": "top_middle",
+                "offset": [0, 24],
+                "layer": 2
+              }
+            },
+            {
+              "chance_text": {
+                "type": "label",
+                "text": "9.00%",
+                "color": [1, 0.55, 0.2],
+                "anchor_from": "top_middle",
+                "anchor_to": "top_middle",
+                "offset": [0, 52],
+                "layer": 3
+              }
+            },
+            {
+              "upgrade_btn": {
+                "type": "image",
+                "texture": "textures/ui/white_background",
+                "color": [0.9, 0.7, 0.2],
+                "size": [150, 24],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left",
+                "offset": [8, -50],
+                "layer": 2
+              }
+            },
+            {
+              "upgrade_text": {
+                "type": "label",
+                "text": "UPGRADE",
+                "color": [0.1, 0.07, 0],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left",
+                "offset": [55, -55],
+                "layer": 3
+              }
             }
           ]
         }
