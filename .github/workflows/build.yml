@@ -1,0 +1,31 @@
+name: Build addon
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pack
+        run: |
+          (cd UpgraderBP && zip -r ../UpgraderBP.mcpack .)
+          (cd UpgraderRP && zip -r ../UpgraderRP.mcpack .)
+          zip Upgrader.mcaddon UpgraderBP.mcpack UpgraderRP.mcpack
+
+      - name: Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: Build ${{ github.run_number }}
+          files: |
+            Upgrader.mcaddon
+            UpgraderBP.mcpack
+            UpgraderRP.mcpack
