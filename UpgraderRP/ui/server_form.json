@@ -44,7 +44,7 @@
             {
               "title": {
                 "type": "label",
-                "text": "ITEM UPGRADER",
+                "text": "УЛУЧШИТЕЛЬ ПРЕДМЕТОВ",
                 "color": [1, 1, 1],
                 "anchor_from": "top_middle",
                 "anchor_to": "top_middle",
@@ -61,18 +61,20 @@
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
                 "offset": [8, 24],
-                "layer": 2
-              }
-            },
-            {
-              "left_text": {
-                "type": "label",
-                "text": "Value: 40",
-                "color": [0.8, 0.8, 0.8],
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [20, 80],
-                "layer": 3
+                "layer": 2,
+                "controls": [
+                  {
+                    "left_text": {
+                      "type": "label",
+                      "text": "Ценность: 40",
+                      "color": [0.8, 0.8, 0.8],
+                      "anchor_from": "bottom_middle",
+                      "anchor_to": "bottom_middle",
+                      "offset": [0, -8],
+                      "layer": 3
+                    }
+                  }
+                ]
               }
             },
             {
@@ -84,18 +86,20 @@
                 "anchor_from": "top_right",
                 "anchor_to": "top_right",
                 "offset": [-8, 24],
-                "layer": 2
-              }
-            },
-            {
-              "right_text": {
-                "type": "label",
-                "text": "Value: 400",
-                "color": [0.8, 0.8, 0.8],
-                "anchor_from": "top_right",
-                "anchor_to": "top_right",
-                "offset": [-14, 80],
-                "layer": 3
+                "layer": 2,
+                "controls": [
+                  {
+                    "right_text": {
+                      "type": "label",
+                      "text": "Ценность: 400",
+                      "color": [0.8, 0.8, 0.8],
+                      "anchor_from": "bottom_middle",
+                      "anchor_to": "bottom_middle",
+                      "offset": [0, -8],
+                      "layer": 3
+                    }
+                  }
+                ]
               }
             },
             {
@@ -107,18 +111,19 @@
                 "anchor_from": "top_middle",
                 "anchor_to": "top_middle",
                 "offset": [0, 24],
-                "layer": 2
-              }
-            },
-            {
-              "chance_text": {
-                "type": "label",
-                "text": "9.00%",
-                "color": [1, 0.55, 0.2],
-                "anchor_from": "top_middle",
-                "anchor_to": "top_middle",
-                "offset": [0, 52],
-                "layer": 3
+                "layer": 2,
+                "controls": [
+                  {
+                    "chance_text": {
+                      "type": "label",
+                      "text": "9.00% шанс",
+                      "color": [1, 0.55, 0.2],
+                      "anchor_from": "middle",
+                      "anchor_to": "middle",
+                      "layer": 3
+                    }
+                  }
+                ]
               }
             },
             {
@@ -130,18 +135,19 @@
                 "anchor_from": "bottom_left",
                 "anchor_to": "bottom_left",
                 "offset": [8, -50],
-                "layer": 2
-              }
-            },
-            {
-              "upgrade_text": {
-                "type": "label",
-                "text": "UPGRADE",
-                "color": [0.1, 0.07, 0],
-                "anchor_from": "bottom_left",
-                "anchor_to": "bottom_left",
-                "offset": [55, -55],
-                "layer": 3
+                "layer": 2,
+                "controls": [
+                  {
+                    "upgrade_text": {
+                      "type": "label",
+                      "text": "УЛУЧШИТЬ",
+                      "color": [0.1, 0.07, 0],
+                      "anchor_from": "middle",
+                      "anchor_to": "middle",
+                      "layer": 3
+                    }
+                  }
+                ]
               }
             }
           ]
