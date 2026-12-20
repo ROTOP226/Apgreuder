@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Upgrader RP",
+    "description": "Текстуры апгрейдера",
+    "uuid": "58d2f0a6-c3e1-47b9-b84d-0f9a2c6e1d73",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 60]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "a91c7e43-2f6b-4d85-93a0-b7e4d1c85a26",
+      "version": [1, 0, 0]
+    }
+  ]
+} 
