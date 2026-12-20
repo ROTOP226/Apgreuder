@@ -1,0 +1,7 @@
+{
+  "resource_pack_name": "upgrader",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "upgrader": { "textures": "textures/items/upgrader" }
+  }
+}
