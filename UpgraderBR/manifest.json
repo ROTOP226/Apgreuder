@@ -4,20 +4,20 @@
     "name": "Upgrader BP",
     "description": "Апгрейдер предметов",
     "uuid": "3f615f26-5db5-4701-b7e5-35b1b15fffa2",
-    "version": [1, 0, 10],
+    "version": [1, 0, 11],
     "min_engine_version": [1, 21, 60]
   },
   "modules": [
     {
       "type": "data",
       "uuid": "30b323af-67d1-4a17-ba1b-486bf33ae5e1",
-      "version": [1, 0, 10]
+      "version": [1, 0, 11]
     },
     {
       "type": "script",
       "language": "javascript",
       "uuid": "401ccd19-4b46-4831-b1cc-9a93b81a708f",
-      "version": [1, 0, 10],
+      "version": [1, 0, 11],
       "entry": "scripts/main.js"
     }
   ],
@@ -28,11 +28,11 @@
     },
     {
       "module_name": "@minecraft/server",
-      "version": "2.8.0"
+      "version": "1.17.0"
     },
     {
       "module_name": "@minecraft/server-ui",
-      "version": "2.0.0"
+      "version": "1.3.0"
     }
   ]
 }
